@@ -1,8 +1,9 @@
 # Atelier Chaimaa
  
-Boutique en ligne fictive réalisée avec **Nuxt 3** et **Tailwind CSS**, dans le cadre du TP 1 du module *Specialized Platform Development 2* (ENSAS).
+Boutique en ligne fictive réalisée avec **Nuxt 3** et **Tailwind CSS**, dans le cadre du TP 1 du module **Développement Backend en JS** (ENSAS).
  
-**Réalisé par :** Chaimaa Benradouan, élève ingénieure en Génie Informatique et IA, option Data & IA.
+**Réalisé par :** Chaimaa Benradouan, élève ingénieure en Génie Informatique et IA, option Data & IA.  
+**Encadrant :** M. Bentajer
  
 - **Site déployé :** https://atelier-chaimaa.netlify.app
 - **Code source :** https://github.com/chaimaabenradouan/atelier-chaimaa
